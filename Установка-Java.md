@@ -15,7 +15,7 @@
 
 JDK поставляют разные компании: Oracle, Amazon (Corretto), Azul (Zulu), Eclipse (Temurin) и другие. В повседневной работе разницы между ними вы не заметите — это всё та же Java под капотом.
 
-Скачиваем [[отсюда](https://adoptium.net/temurin/releases?version=17)](https://adoptium.net/temurin/releases?version=17    )
+Скачиваем [отсюда](https://adoptium.net/temurin/releases?version=17)
 
 **для Windows:**
 
@@ -70,7 +70,7 @@ JDK поставляют разные компании: Oracle, Amazon (Corretto
 1. Проверить наличие Java: открыть терминал и ввести ```java --version```.
 Если система отобразила версию Java, например, ```java version "17.0.10"``` (главное чтобы первое число, главная-"мажорная" версия было 17), то переходить к установке Gradle, в противном случае, следовать далее по инструкции;
 
-2. Скачать и установить Java: перейти по ссылке [[JDK](https://www.oracle.com/ru/java/technologies/javase/jdk17-archive-downloads.html)](https://www.oracle.com/ru/java/technologies/javase/jdk17-archive-downloads.html    ), скачать установщик ```macOS x64 DMG Installer``` и установить его;
+2. Скачать и установить Java: перейти по ссылке [JDK](https://www.oracle.com/ru/java/technologies/javase/jdk17-archive-downloads.html), скачать установщик ```macOS x64 DMG Installer``` и установить его;
 
 3. Указать переменную среды ```JAVA_HOME```: найти и скопировать путь, по которому установлена Java (как правило, это ```/Library/Java/JavaVirtualMachines/jdk-версияJava.jdk/Contents/Home```), перейти в домашнюю директорию пользователя ```cd``` и добавить в файл ```.zshrc``` скопированный ранее путь. Редактировать файл можно, например, с помощью nano ```nano .zshrc```. Сохранить изменения и закрыть терминал.
 
@@ -98,4 +98,4 @@ JDK поставляют разные компании: Oracle, Amazon (Corretto
 
 4. Проверить корректность установки: заново открыть терминал и ввести ```java --version```. Убедиться, что система отображает установленную версию Java;
 
-5. Перейти к установке Gradle
+5. Перейти к [установке Gradle](https://github.com/java-automation-qa/getting-started/wiki/2.-%D0%A3%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0-Gradle).
