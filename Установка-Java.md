@@ -15,12 +15,13 @@
 
 JDK поставляют разные компании: Oracle, Amazon (Corretto), Azul (Zulu), Eclipse (Temurin) и другие. В повседневной работе разницы между ними вы не заметите — это всё та же Java под капотом.
 
-Скачиваем [отсюда](https://adoptium.net/temurin/releases?version=17)
+Скачиваем [[отсюда](https://adoptium.net/temurin/releases?version=17)](https://adoptium.net/temurin/releases?version=17    )
 
 **для Windows:**
 
 1. Выбираем zip версию, нажимаем кнопку скачивания:
-<img width="1425" height="350" alt="download-java" src="https://github.com/user-attachments/assets/dfcaf246-ee13-434b-8f12-0eacc1aa1385" />
+
+![download-java](https://github.com/user-attachments/assets/dfcaf246-ee13-434b-8f12-0eacc1aa1385)
 
 2. Создаем папку Java в любом удобном вам месте, например `C:\Program Files\Java`
 
@@ -29,33 +30,39 @@ JDK поставляют разные компании: Oracle, Amazon (Corretto
 4. Для удобства рекомендую папку переименовать в `jdk-17` (`C:\Program Files\Java\jdk-17`)
 
 5. Вводим в поиск в системе слово `"переменных"` и должен появится компонент `"Изменение системных переменных среды"`. Открываем.
-<img width="781" height="734" alt="change-system_vars" src="https://github.com/user-attachments/assets/598dd9e4-97e1-436e-afae-12b25154564b" />
+
+![change-system_vars](https://github.com/user-attachments/assets/598dd9e4-97e1-436e-afae-12b25154564b)
 
 6. В открывшемся окне выбираем `"Переменные среды..."`
-<img width="412" height="486" alt="system-vars" src="https://github.com/user-attachments/assets/1599d230-ae6b-489f-a842-838acf5d4c74" />
+
+![system-vars](https://github.com/user-attachments/assets/1599d230-ae6b-489f-a842-838acf5d4c74)
 
 7. В открывшемся окне нажимаем `"Создать..."`
-<img width="618" height="585" alt="create-system-var" src="https://github.com/user-attachments/assets/ed64a916-c812-400d-b8b1-bac246841d56" />
 
-8. В поле `"Имя переменной"` ввести `JAVA_HOME`
+![create-system-var](https://github.com/user-attachments/assets/ed64a916-c812-400d-b8b1-bac246841d56)
 
-9. В поле `"Значение переменной"` ввести путь к папке в которой установлена Java (`C:\Program Files\Java\jdk-17`)
-<img width="653" height="165" alt="new-system-var" src="https://github.com/user-attachments/assets/fffe355d-1e81-41f6-9535-48a8242c72af" />
+8. В поле `"Имя переменной"` ввести `JAVA_HOME`
+
+9. В поле `"Значение переменной"` ввести путь к папке в которой установлена Java (`C:\Program Files\Java\jdk-17`)
+
+![new-system-var](https://github.com/user-attachments/assets/fffe355d-1e81-41f6-9535-48a8242c72af)
 
 10. Нажать `"ОК"`
 
 11. Найти переменную `Path` в разделе `"Системные переменные"` и дважды кликнуть на нее
-<img width="618" height="585" alt="path-var" src="https://github.com/user-attachments/assets/3b34e802-06eb-4e4e-8bd4-3d34c38ae973" />
+
+![path-var](https://github.com/user-attachments/assets/3b34e802-06eb-4e4e-8bd4-3d34c38ae973)
 
 12. Нажать `"Создать"` и в появившемся поле ввести `%JAVA_HOME%\bin`
-<img width="527" height="501" alt="java_home_path_var" src="https://github.com/user-attachments/assets/94e3258b-071b-449d-8c1d-3a7c3cf3c892" />
+
+![java_home_path_var](https://github.com/user-attachments/assets/94e3258b-071b-449d-8c1d-3a7c3cf3c892)
 
 13. Нажать `"ОК"`
-> **Важно:** Следующие этапы (установка Gradle, установка IntelliJ Idea и установка Git) также потребуют перезагрузки компьютера. Если вы не хотите перезагружать компьютер несколько раз, пропустите п. 14 и п. 15 и переходите к установке Gradle
+> **Важно:** Следующие этапы (установка Gradle, установка IntelliJ Idea и установка Git) также потребуют перезагрузки компьютера. Если вы не хотите перезагружать компьютер несколько раз, пропустите п. 14 и п. 15 и переходите к установке Gradle
 
 14. Перезагрузить компьютер, чтобы изменения вступили в силу
 
-15. Открыть терминал Windows и ввести команду `java -version`. Убедиться, что версия Java соответствует скачанной (17.X.X). Если всё успешно, перейти к установке Gradle ==(вставить ссылку)
+15. Открыть терминал Windows и ввести команду `java -version`. Убедиться, что версия Java соответствует скачанной (17.X.X). Если всё успешно, перейти к установке Gradle ==(вставить ссылку)
    
 ---
 ### macOS
@@ -63,7 +70,7 @@ JDK поставляют разные компании: Oracle, Amazon (Corretto
 1. Проверить наличие Java: открыть терминал и ввести ```java --version```.
 Если система отобразила версию Java, например, ```java version "17.0.10"``` (главное чтобы первое число, главная-"мажорная" версия было 17), то переходить к установке Gradle, в противном случае, следовать далее по инструкции;
 
-2. Скачать и установить Java: перейти по ссылке [JDK](https://www.oracle.com/ru/java/technologies/javase/jdk17-archive-downloads.html), скачать установщик ```macOS x64 DMG Installer``` и установить его;
+2. Скачать и установить Java: перейти по ссылке [[JDK](https://www.oracle.com/ru/java/technologies/javase/jdk17-archive-downloads.html)](https://www.oracle.com/ru/java/technologies/javase/jdk17-archive-downloads.html    ), скачать установщик ```macOS x64 DMG Installer``` и установить его;
 
 3. Указать переменную среды ```JAVA_HOME```: найти и скопировать путь, по которому установлена Java (как правило, это ```/Library/Java/JavaVirtualMachines/jdk-версияJava.jdk/Contents/Home```), перейти в домашнюю директорию пользователя ```cd``` и добавить в файл ```.zshrc``` скопированный ранее путь. Редактировать файл можно, например, с помощью nano ```nano .zshrc```. Сохранить изменения и закрыть терминал.
 
